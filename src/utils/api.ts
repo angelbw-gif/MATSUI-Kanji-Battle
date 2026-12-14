@@ -55,6 +55,12 @@ async function apiFetch<T>(url: string, init?: RequestInit): Promise<T> {
 
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
+    if (res.status === 405) {
+      throw new HttpError(
+        405,
+        'Server backend tidak aktif pada tautan preview statis (405). Buka lewat Preview Development atau Publish aplikasi ke Cloud Run agar sistem login & battle online aktif.'
+      );
+    }
     throw new HttpError(res.status, data.error || `Request failed (${res.status})`);
   }
   return data as T;
