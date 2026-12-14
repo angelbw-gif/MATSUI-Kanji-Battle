@@ -1,0 +1,6 @@
+{
+  "name": "MATSUI Kanji Duel",
+  "description": "Game duel hafalan kanji JLPT N5-N1 real-time dengan karakter pixel RPG, kuis kosakata pilihan ganda, flashcard kotoba, streak harian, dan leaderboard sekolah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

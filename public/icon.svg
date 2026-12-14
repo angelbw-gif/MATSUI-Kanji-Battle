@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb923c" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bgGrad)" />
+  <rect x="28" y="28" width="456" height="456" rx="76" fill="#fff7ed" stroke="#3b2314" stroke-width="24" />
+  <rect x="52" y="52" width="408" height="408" rx="56" fill="#ffedd5" stroke="#ea580c" stroke-width="10" />
+  <text
+    x="256"
+    y="336"
+    text-anchor="middle"
+    font-family="'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif"
+    font-weight="900"
+    font-size="270"
+    fill="#c2410c"
+  >漢</text>
+  <rect x="136" y="388" width="240" height="36" rx="10" fill="#3b2314" />
+  <text
+    x="256"
+    y="413"
+    text-anchor="middle"
+    font-family="'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif"
+    font-weight="800"
+    font-size="22"
+    letter-spacing="4"
+    fill="#fff7ed"
+  >MATSUI</text>
+</svg>

@@ -1,0 +1,1697 @@
+{
+  "users": {
+    "teacher-angel": {
+      "id": "teacher-angel",
+      "email": "angelsalsadilla@gmail.com",
+      "name": "Matsui",
+      "role": "teacher",
+      "avatarConfig": {
+        "archetypeId": "ambis_study",
+        "characterName": "Sensei",
+        "title": "Si Ambis Studygram",
+        "skinTone": "#F5C6A5",
+        "hairStyle": "bun",
+        "hairColor": "#7C2D12",
+        "outfitColor": "#F59E0B",
+        "accessory": "glasses"
+      },
+      "xp": 1280,
+      "level": 5,
+      "rating": 1340,
+      "totalPoints": 6420,
+      "totalCorrect": 48,
+      "totalAnswered": 50,
+      "avgResponseMs": 1850,
+      "duelsPlayed": 8,
+      "duelsWon": 7,
+      "quizzesPlayed": 4,
+      "streak": 7,
+      "longestStreak": 12,
+      "lastCompletedDate": "2026-11-19",
+      "streakDates": [
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19"
+      ],
+      "skillUpgrades": {
+        "focus": 3,
+        "reflex": 1,
+        "memory": 0
+      },
+      "createdAt": "2026-11-14T07:29:40.893Z",
+      "jlptLevel": "N5",
+      "onboardingCompleted": true,
+      "longestStreakDate": "2026-11-19",
+      "isGrandMaster": true
+    },
+    "student-akira": {
+      "id": "student-akira",
+      "email": "akira.tanaka@sekolah.id",
+      "name": "Akira Pratama",
+      "role": "student",
+      "avatarConfig": {
+        "archetypeId": "center_idol",
+        "characterName": "Akira",
+        "title": "Si Center Idol",
+        "skinTone": "#FCD5B5",
+        "hairStyle": "bob",
+        "hairColor": "#EC4899",
+        "outfitColor": "#3B82F6",
+        "accessory": "lightstick"
+      },
+      "xp": 1016,
+      "level": 5,
+      "rating": 1239,
+      "totalPoints": 5937,
+      "totalCorrect": 44,
+      "totalAnswered": 55,
+      "avgResponseMs": 1805,
+      "duelsPlayed": 10,
+      "duelsWon": 6,
+      "quizzesPlayed": 6,
+      "streak": 1,
+      "longestStreak": 8,
+      "lastCompletedDate": "2026-12-14",
+      "streakDates": [
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-12-14"
+      ],
+      "skillUpgrades": {
+        "focus": 2,
+        "reflex": 1,
+        "memory": 0
+      },
+      "createdAt": "2026-11-14T07:29:40.893Z",
+      "jlptLevel": "N5",
+      "onboardingCompleted": true,
+      "longestStreakDate": "2026-11-19",
+      "isGrandMaster": false
+    },
+    "student-nadia": {
+      "id": "student-nadia",
+      "email": "nadia.cozy@sekolah.id",
+      "name": "Nadia Putri",
+      "role": "student",
+      "avatarConfig": {
+        "archetypeId": "introvert",
+        "characterName": "Nadia",
+        "title": "Si Introvert",
+        "skinTone": "#FDE2C8",
+        "hairStyle": "hoodie",
+        "hairColor": "#4F46E5",
+        "outfitColor": "#475569",
+        "accessory": "headphones"
+      },
+      "xp": 810,
+      "level": 4,
+      "rating": 1210,
+      "totalPoints": 4820,
+      "totalCorrect": 38,
+      "totalAnswered": 44,
+      "avgResponseMs": 2380,
+      "duelsPlayed": 7,
+      "duelsWon": 5,
+      "quizzesPlayed": 6,
+      "streak": 4,
+      "longestStreak": 6,
+      "lastCompletedDate": "2026-11-19",
+      "streakDates": [
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19"
+      ],
+      "skillUpgrades": {
+        "focus": 2,
+        "reflex": 1,
+        "memory": 0
+      },
+      "createdAt": "2026-11-14T07:29:40.893Z",
+      "jlptLevel": "N4",
+      "onboardingCompleted": true,
+      "longestStreakDate": "2026-11-19"
+    },
+    "student-raka": {
+      "id": "student-raka",
+      "email": "raka.kalcer@sekolah.id",
+      "name": "Raka Wijaya",
+      "role": "student",
+      "avatarConfig": {
+        "archetypeId": "anak_kalcer",
+        "characterName": "Raka",
+        "title": "Si Anak Kalcer",
+        "skinTone": "#E8B892",
+        "hairStyle": "spiky",
+        "hairColor": "#1E293B",
+        "outfitColor": "#10B981",
+        "accessory": "beret"
+      },
+      "xp": 640,
+      "level": 4,
+      "rating": 1145,
+      "totalPoints": 3690,
+      "totalCorrect": 30,
+      "totalAnswered": 40,
+      "avgResponseMs": 2790,
+      "duelsPlayed": 6,
+      "duelsWon": 3,
+      "quizzesPlayed": 4,
+      "streak": 3,
+      "longestStreak": 5,
+      "lastCompletedDate": "2026-11-18",
+      "streakDates": [
+        "2026-11-17",
+        "2026-11-18"
+      ],
+      "skillUpgrades": {
+        "focus": 2,
+        "reflex": 1,
+        "memory": 0
+      },
+      "createdAt": "2026-11-14T07:29:40.893Z",
+      "jlptLevel": "N4",
+      "onboardingCompleted": true,
+      "longestStreakDate": "2026-11-18"
+    },
+    "student-kenji": {
+      "id": "student-kenji",
+      "email": "kenji.senpai@sekolah.id",
+      "name": "Kenji Mahendra",
+      "role": "student",
+      "avatarConfig": {
+        "archetypeId": "wibu_sepuh",
+        "characterName": "Kenji",
+        "title": "Si Wibu Sepuh",
+        "skinTone": "#FCD5B5",
+        "hairStyle": "long",
+        "hairColor": "#0F172A",
+        "outfitColor": "#E11D48",
+        "accessory": "headband"
+      },
+      "xp": 1080,
+      "level": 5,
+      "rating": 1295,
+      "totalPoints": 5890,
+      "totalCorrect": 44,
+      "totalAnswered": 48,
+      "avgResponseMs": 1960,
+      "duelsPlayed": 10,
+      "duelsWon": 7,
+      "quizzesPlayed": 3,
+      "streak": 6,
+      "longestStreak": 9,
+      "lastCompletedDate": "2026-11-19",
+      "streakDates": [
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19"
+      ],
+      "skillUpgrades": {
+        "focus": 3,
+        "reflex": 1,
+        "memory": 0
+      },
+      "createdAt": "2026-11-14T07:29:40.893Z",
+      "jlptLevel": "N5",
+      "onboardingCompleted": true,
+      "longestStreakDate": "2026-11-19"
+    },
+    "usr-f1de6bd7": {
+      "id": "usr-f1de6bd7",
+      "email": "kana.tester@gmail.com",
+      "name": "Kana Tester",
+      "role": "student",
+      "isGrandMaster": false,
+      "jlptLevel": "N5",
+      "onboardingCompleted": true,
+      "avatarConfig": {
+        "archetypeId": "center_idol",
+        "characterName": "Kana Tester",
+        "title": "Si Center Idol",
+        "skinTone": "#FCD5B5",
+        "hairStyle": "bob",
+        "hairColor": "#EA580C",
+        "outfitStyle": "blazer",
+        "outfitColor": "#F97316",
+        "accessory": "lightstick"
+      },
+      "xp": 132,
+      "level": 1,
+      "rating": 1016,
+      "totalPoints": 398,
+      "totalCorrect": 2,
+      "totalAnswered": 4,
+      "avgResponseMs": 135,
+      "duelsPlayed": 1,
+      "duelsWon": 1,
+      "quizzesPlayed": 1,
+      "streak": 1,
+      "longestStreak": 1,
+      "longestStreakDate": "2026-12-11",
+      "lastCompletedDate": "2026-12-11",
+      "streakDates": [
+        "2026-12-11"
+      ],
+      "skillUpgrades": {
+        "focus": 0,
+        "reflex": 0,
+        "memory": 0
+      },
+      "createdAt": "2026-12-11T07:39:26.869Z"
+    }
+  },
+  "emailIndex": {
+    "angelsalsadilla@gmail.com": "teacher-angel",
+    "akira.tanaka@sekolah.id": "student-akira",
+    "nadia.cozy@sekolah.id": "student-nadia",
+    "raka.kalcer@sekolah.id": "student-raka",
+    "kenji.senpai@sekolah.id": "student-kenji",
+    "kana.tester@gmail.com": "usr-f1de6bd7"
+  },
+  "sessions": {
+    "423474c15bf70f262e31499bc2526410415d382752c8ad99": {
+      "userId": "student-akira",
+      "createdAt": "2026-11-20T04:05:51.539Z"
+    },
+    "a9a8e57f1bb8ab3b0f3b41213e3bebd4b42b05d6567ffbeb": {
+      "userId": "teacher-angel",
+      "createdAt": "2026-11-23T09:06:16.444Z"
+    },
+    "153b74e9ce3a63584e227720bdc614c4dc166b0c3739e11f": {
+      "userId": "teacher-angel",
+      "createdAt": "2026-11-23T09:08:28.425Z"
+    },
+    "fa16e8b50747eb7be191df4bbbb15e2e0dbcfada3031dc6e": {
+      "userId": "teacher-angel",
+      "createdAt": "2026-11-23T09:20:19.133Z"
+    },
+    "fb9aae5fbb582571d511ad5c6472060d54c83711e20a534b": {
+      "userId": "teacher-angel",
+      "createdAt": "2026-11-23T09:20:51.559Z"
+    },
+    "93a135c8708a0ce41fdab068cacc2e55a449380268ffa0f6": {
+      "userId": "teacher-angel",
+      "createdAt": "2026-12-10T01:23:12.792Z"
+    },
+    "34e102c88a317169e95318d5da3c69905e8e125e9acf25a6": {
+      "userId": "student-akira",
+      "createdAt": "2026-12-10T04:21:03.963Z"
+    },
+    "ffcec2f2165df8c31a5ec0a3190206f04e83ee8582b14573": {
+      "userId": "student-akira",
+      "createdAt": "2026-12-10T04:21:06.929Z"
+    },
+    "f29e29adf73443c4056f0a368cf7eaf3a752515a847f37b9": {
+      "userId": "student-akira",
+      "createdAt": "2026-12-10T04:22:30.544Z"
+    },
+    "d6370d9af45c813a0a1945ed96f85bd360eeed7a4635f231": {
+      "userId": "student-akira",
+      "createdAt": "2026-12-10T04:22:33.328Z"
+    },
+    "ffea92348bc68aa7b66b5712097c5cf9e3d9a290b7c3ffb8": {
+      "userId": "usr-f1de6bd7",
+      "createdAt": "2026-12-11T07:39:26.869Z"
+    },
+    "32a18cf7d0ee8296a24fbce3c62bb2fc31fd57b4a5944245": {
+      "userId": "student-akira",
+      "createdAt": "2026-12-14T06:42:27.651Z"
+    },
+    "6dbca241312e3a4fbe6cd70421c31304a7efb9233ec90c1c": {
+      "userId": "student-akira",
+      "createdAt": "2026-12-14T06:53:22.013Z"
+    },
+    "cf481d1ce13e865c1b2151b8d018d967bbc7246ebf8bd243": {
+      "userId": "student-akira",
+      "createdAt": "2026-12-14T07:13:09.071Z"
+    },
+    "3ac8de4a07deeb6f1f15940c8c5449116d6a22dff10ab0ac": {
+      "userId": "student-akira",
+      "createdAt": "2026-12-14T07:20:52.540Z"
+    },
+    "8a0c2d17a505e95e33b485026ccf2ccd123ee57e63f15392": {
+      "userId": "student-akira",
+      "createdAt": "2026-12-14T07:32:28.264Z"
+    },
+    "6e229016866b9adb617efdbf9988cc95c99f716c1ecaf283": {
+      "userId": "student-akira",
+      "createdAt": "2026-12-14T07:35:15.078Z"
+    },
+    "92949786cea9d366b0549957dbf1b9e4aadba115a94e4fd9": {
+      "userId": "student-akira",
+      "createdAt": "2026-12-14T07:39:13.437Z"
+    },
+    "0d8988e77935b2e7e5dd04e6fcfc52104ca69ec6eff71203": {
+      "userId": "student-akira",
+      "createdAt": "2026-12-14T07:57:22.363Z"
+    },
+    "0c9bd09b39a9e842a2b24be6bf59aa6bd039ae81e7c6227e": {
+      "userId": "student-akira",
+      "createdAt": "2026-12-14T07:59:17.937Z"
+    },
+    "9800fab4056d65d103b722ecda06d5a99b7135f38ff19278": {
+      "userId": "student-akira",
+      "createdAt": "2026-12-14T08:08:49.051Z"
+    }
+  },
+  "matches": [
+    {
+      "id": "quiz-38f3d8aa",
+      "mode": "quiz",
+      "roomCode": null,
+      "isPrivate": false,
+      "jlptLevel": "HIRAGANA",
+      "kanaSoundFilter": "youon",
+      "createdAt": "2026-12-14T06:43:25.906Z",
+      "players": [
+        {
+          "userId": "student-akira",
+          "name": "Akira Pratama",
+          "avatarConfig": {
+            "archetypeId": "center_idol",
+            "characterName": "Akira",
+            "title": "Si Center Idol",
+            "skinTone": "#FCD5B5",
+            "hairStyle": "bob",
+            "hairColor": "#EC4899",
+            "outfitColor": "#3B82F6",
+            "accessory": "lightstick"
+          },
+          "score": 597,
+          "correctCount": 3,
+          "totalQuestions": 5,
+          "accuracyPct": 60,
+          "avgResponseMs": 150,
+          "isWinner": false,
+          "ratingDelta": 0,
+          "xpEarned": 61
+        }
+      ],
+      "questionLogsByUser": {
+        "student-akira": [
+          {
+            "kanjiId": "hira-byu",
+            "kanji": "びゅ",
+            "reading": "byu",
+            "meaning": "Hiragana Yōon \"byu\"",
+            "level": "HIRAGANA",
+            "isCorrect": false,
+            "responseTimeMs": 150,
+            "pointsEarned": 0
+          },
+          {
+            "kanjiId": "hira-pya",
+            "kanji": "ぴゃ",
+            "reading": "pya",
+            "meaning": "Hiragana Yōon \"pya\"",
+            "level": "HIRAGANA",
+            "isCorrect": true,
+            "responseTimeMs": 150,
+            "pointsEarned": 199
+          },
+          {
+            "kanjiId": "hira-gya",
+            "kanji": "ぎゃ",
+            "reading": "gya",
+            "meaning": "Hiragana Yōon \"gya\"",
+            "level": "HIRAGANA",
+            "isCorrect": false,
+            "responseTimeMs": 150,
+            "pointsEarned": 0
+          },
+          {
+            "kanjiId": "hira-myu",
+            "kanji": "みゅ",
+            "reading": "myu",
+            "meaning": "Hiragana Yōon \"myu\"",
+            "level": "HIRAGANA",
+            "isCorrect": true,
+            "responseTimeMs": 150,
+            "pointsEarned": 199
+          },
+          {
+            "kanjiId": "hira-pyo",
+            "kanji": "ぴょ",
+            "reading": "pyo",
+            "meaning": "Hiragana Yōon \"pyo\"",
+            "level": "HIRAGANA",
+            "isCorrect": true,
+            "responseTimeMs": 150,
+            "pointsEarned": 199
+          }
+        ]
+      }
+    },
+    {
+      "id": "match-db8c22ff",
+      "mode": "duel",
+      "roomCode": "7BFJ35",
+      "isPrivate": false,
+      "jlptLevel": "KATAKANA",
+      "createdAt": "2026-12-11T07:40:17.237Z",
+      "players": [
+        {
+          "userId": "usr-f1de6bd7",
+          "name": "Kana Tester",
+          "avatarConfig": {
+            "archetypeId": "center_idol",
+            "characterName": "Kana Tester",
+            "title": "Si Center Idol",
+            "skinTone": "#FCD5B5",
+            "hairStyle": "bob",
+            "hairColor": "#EA580C",
+            "outfitStyle": "blazer",
+            "outfitColor": "#F97316",
+            "accessory": "lightstick"
+          },
+          "score": 199,
+          "correctCount": 1,
+          "totalQuestions": 2,
+          "accuracyPct": 50,
+          "avgResponseMs": 120,
+          "isWinner": true,
+          "ratingDelta": 16,
+          "xpEarned": 95
+        },
+        {
+          "userId": "bot-7BFJ35",
+          "name": "Salsa Ambis (Bot)",
+          "avatarConfig": {
+            "archetypeId": "ambis_study",
+            "characterName": "Salsa Ambis",
+            "title": "Si Ambis Studygram",
+            "skinTone": "#F5C6A5",
+            "hairStyle": "bun",
+            "hairColor": "#7C2D12",
+            "outfitStyle": "blazer",
+            "outfitColor": "#F59E0B",
+            "accessory": "glasses"
+          },
+          "score": 172,
+          "correctCount": 1,
+          "totalQuestions": 2,
+          "accuracyPct": 50,
+          "avgResponseMs": 2979,
+          "isWinner": false,
+          "ratingDelta": 0,
+          "xpEarned": 50
+        }
+      ],
+      "questionLogsByUser": {
+        "usr-f1de6bd7": [
+          {
+            "kanjiId": "kata-i",
+            "kanji": "イ",
+            "reading": "i",
+            "meaning": "Katakana \"i\"",
+            "level": "KATAKANA",
+            "isCorrect": true,
+            "responseTimeMs": 120,
+            "pointsEarned": 199
+          },
+          {
+            "kanjiId": "kata-ko",
+            "kanji": "コ",
+            "reading": "ko",
+            "meaning": "Katakana \"ko\"",
+            "level": "KATAKANA",
+            "isCorrect": false,
+            "responseTimeMs": 120,
+            "pointsEarned": 0
+          }
+        ],
+        "bot-7BFJ35": [
+          {
+            "kanjiId": "kata-i",
+            "kanji": "イ",
+            "reading": "i",
+            "meaning": "Katakana \"i\"",
+            "level": "KATAKANA",
+            "isCorrect": true,
+            "responseTimeMs": 2806,
+            "pointsEarned": 172
+          },
+          {
+            "kanjiId": "kata-ko",
+            "kanji": "コ",
+            "reading": "ko",
+            "meaning": "Katakana \"ko\"",
+            "level": "KATAKANA",
+            "isCorrect": false,
+            "responseTimeMs": 3151,
+            "pointsEarned": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "quiz-01845752",
+      "mode": "quiz",
+      "roomCode": null,
+      "isPrivate": false,
+      "jlptLevel": "HIRAGANA",
+      "createdAt": "2026-12-11T07:40:04.722Z",
+      "players": [
+        {
+          "userId": "usr-f1de6bd7",
+          "name": "Kana Tester",
+          "avatarConfig": {
+            "archetypeId": "center_idol",
+            "characterName": "Kana Tester",
+            "title": "Si Center Idol",
+            "skinTone": "#FCD5B5",
+            "hairStyle": "bob",
+            "hairColor": "#EA580C",
+            "outfitStyle": "blazer",
+            "outfitColor": "#F97316",
+            "accessory": "lightstick"
+          },
+          "score": 199,
+          "correctCount": 1,
+          "totalQuestions": 2,
+          "accuracyPct": 50,
+          "avgResponseMs": 150,
+          "isWinner": false,
+          "ratingDelta": 0,
+          "xpEarned": 37
+        }
+      ],
+      "questionLogsByUser": {
+        "usr-f1de6bd7": [
+          {
+            "kanjiId": "hira-ke",
+            "kanji": "け",
+            "reading": "ke",
+            "meaning": "Hiragana \"ke\"",
+            "level": "HIRAGANA",
+            "isCorrect": false,
+            "responseTimeMs": 150,
+            "pointsEarned": 0
+          },
+          {
+            "kanjiId": "hira-se",
+            "kanji": "せ",
+            "reading": "se",
+            "meaning": "Hiragana \"se\"",
+            "level": "HIRAGANA",
+            "isCorrect": true,
+            "responseTimeMs": 150,
+            "pointsEarned": 199
+          }
+        ]
+      }
+    },
+    {
+      "id": "match-19f7a3ce",
+      "mode": "duel",
+      "roomCode": "BSYYXM",
+      "isPrivate": true,
+      "jlptLevel": "N5",
+      "createdAt": "2026-11-19T07:30:28.244Z",
+      "players": [
+        {
+          "userId": "bot-BSYYXM",
+          "name": "Nadia Cozy (Bot)",
+          "avatarConfig": {
+            "archetypeId": "introvert",
+            "characterName": "Nadia Cozy",
+            "title": "Si Introvert",
+            "skinTone": "#FDE2C8",
+            "hairStyle": "hoodie",
+            "hairColor": "#4F46E5",
+            "outfitColor": "#475569",
+            "accessory": "headphones"
+          },
+          "score": 685,
+          "correctCount": 4,
+          "totalQuestions": 5,
+          "accuracyPct": 80,
+          "avgResponseMs": 2851,
+          "isWinner": true,
+          "ratingDelta": 0,
+          "xpEarned": 140
+        },
+        {
+          "userId": "student-akira",
+          "name": "Akira Pratama",
+          "avatarConfig": {
+            "archetypeId": "center_idol",
+            "characterName": "Akira",
+            "title": "Si Center Idol",
+            "skinTone": "#FCD5B5",
+            "hairStyle": "bob",
+            "hairColor": "#EC4899",
+            "outfitColor": "#3B82F6",
+            "accessory": "lightstick"
+          },
+          "score": 0,
+          "correctCount": 0,
+          "totalQuestions": 5,
+          "accuracyPct": 0,
+          "avgResponseMs": 442,
+          "isWinner": false,
+          "ratingDelta": -26,
+          "xpEarned": 35
+        }
+      ],
+      "questionLogsByUser": {
+        "bot-BSYYXM": [
+          {
+            "kanjiId": "n5-18",
+            "kanji": "名前",
+            "reading": "なまえ",
+            "meaning": "Nama",
+            "level": "N5",
+            "isCorrect": true,
+            "responseTimeMs": 2783,
+            "pointsEarned": 172
+          },
+          {
+            "kanjiId": "n5-6",
+            "kanji": "川",
+            "reading": "かわ",
+            "meaning": "Sungai",
+            "level": "N5",
+            "isCorrect": true,
+            "responseTimeMs": 3918,
+            "pointsEarned": 161
+          },
+          {
+            "kanjiId": "n5-16",
+            "kanji": "電車",
+            "reading": "でんしゃ",
+            "meaning": "Kereta listrik",
+            "level": "N5",
+            "isCorrect": false,
+            "responseTimeMs": 2772,
+            "pointsEarned": 0
+          },
+          {
+            "kanjiId": "n5-5",
+            "kanji": "山",
+            "reading": "やま",
+            "meaning": "Gunung",
+            "level": "N5",
+            "isCorrect": true,
+            "responseTimeMs": 1614,
+            "pointsEarned": 184
+          },
+          {
+            "kanjiId": "n5-14",
+            "kanji": "書く",
+            "reading": "かく",
+            "meaning": "Menulis",
+            "level": "N5",
+            "isCorrect": true,
+            "responseTimeMs": 3168,
+            "pointsEarned": 168
+          }
+        ],
+        "student-akira": [
+          {
+            "kanjiId": "n5-18",
+            "kanji": "名前",
+            "reading": "なまえ",
+            "meaning": "Nama",
+            "level": "N5",
+            "isCorrect": false,
+            "responseTimeMs": 799,
+            "pointsEarned": 0
+          },
+          {
+            "kanjiId": "n5-6",
+            "kanji": "川",
+            "reading": "かわ",
+            "meaning": "Sungai",
+            "level": "N5",
+            "isCorrect": false,
+            "responseTimeMs": 364,
+            "pointsEarned": 0
+          },
+          {
+            "kanjiId": "n5-16",
+            "kanji": "電車",
+            "reading": "でんしゃ",
+            "meaning": "Kereta listrik",
+            "level": "N5",
+            "isCorrect": false,
+            "responseTimeMs": 374,
+            "pointsEarned": 0
+          },
+          {
+            "kanjiId": "n5-5",
+            "kanji": "山",
+            "reading": "やま",
+            "meaning": "Gunung",
+            "level": "N5",
+            "isCorrect": false,
+            "responseTimeMs": 490,
+            "pointsEarned": 0
+          },
+          {
+            "kanjiId": "n5-14",
+            "kanji": "書く",
+            "reading": "かく",
+            "meaning": "Menulis",
+            "level": "N5",
+            "isCorrect": false,
+            "responseTimeMs": 184,
+            "pointsEarned": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "match-seed-1",
+      "mode": "duel",
+      "roomCode": "N5DUEL",
+      "isPrivate": false,
+      "jlptLevel": "N5",
+      "createdAt": "2026-11-19T03:29:40.894Z",
+      "players": [
+        {
+          "userId": "student-kenji",
+          "name": "Kenji Mahendra",
+          "avatarConfig": {
+            "archetypeId": "wibu_sepuh",
+            "characterName": "Kenji",
+            "title": "Si Wibu Sepuh",
+            "skinTone": "#FCD5B5",
+            "hairStyle": "long",
+            "hairColor": "#0F172A",
+            "outfitColor": "#E11D48",
+            "accessory": "headband"
+          },
+          "score": 885,
+          "correctCount": 5,
+          "totalQuestions": 5,
+          "accuracyPct": 100,
+          "avgResponseMs": 1840,
+          "isWinner": true,
+          "ratingDelta": 18,
+          "xpEarned": 120
+        },
+        {
+          "userId": "student-akira",
+          "name": "Akira Pratama",
+          "avatarConfig": {
+            "archetypeId": "center_idol",
+            "characterName": "Akira",
+            "title": "Si Center Idol",
+            "skinTone": "#FCD5B5",
+            "hairStyle": "bob",
+            "hairColor": "#EC4899",
+            "outfitColor": "#3B82F6",
+            "accessory": "lightstick"
+          },
+          "score": 740,
+          "correctCount": 4,
+          "totalQuestions": 5,
+          "accuracyPct": 80,
+          "avgResponseMs": 2210,
+          "isWinner": false,
+          "ratingDelta": -12,
+          "xpEarned": 75
+        }
+      ],
+      "questionLogsByUser": {
+        "student-kenji": [
+          {
+            "kanjiId": "n5-1",
+            "kanji": "日",
+            "reading": "にち / ひ",
+            "meaning": "Hari / Matahari",
+            "level": "N5",
+            "isCorrect": true,
+            "responseTimeMs": 1620,
+            "pointsEarned": 184
+          },
+          {
+            "kanjiId": "n5-2",
+            "kanji": "水",
+            "reading": "みず",
+            "meaning": "Air",
+            "level": "N5",
+            "isCorrect": true,
+            "responseTimeMs": 1890,
+            "pointsEarned": 181
+          }
+        ],
+        "student-akira": [
+          {
+            "kanjiId": "n5-1",
+            "kanji": "日",
+            "reading": "にち / ひ",
+            "meaning": "Hari / Matahari",
+            "level": "N5",
+            "isCorrect": true,
+            "responseTimeMs": 2100,
+            "pointsEarned": 179
+          },
+          {
+            "kanjiId": "n5-2",
+            "kanji": "水",
+            "reading": "みず",
+            "meaning": "Air",
+            "level": "N5",
+            "isCorrect": false,
+            "responseTimeMs": 3400,
+            "pointsEarned": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "match-seed-2",
+      "mode": "duel",
+      "roomCode": "PRIV88",
+      "isPrivate": true,
+      "jlptLevel": "N4",
+      "createdAt": "2026-11-18T13:29:40.894Z",
+      "players": [
+        {
+          "userId": "student-nadia",
+          "name": "Nadia Putri",
+          "avatarConfig": {
+            "archetypeId": "introvert",
+            "characterName": "Nadia",
+            "title": "Si Introvert",
+            "skinTone": "#FDE2C8",
+            "hairStyle": "hoodie",
+            "hairColor": "#4F46E5",
+            "outfitColor": "#475569",
+            "accessory": "headphones"
+          },
+          "score": 810,
+          "correctCount": 5,
+          "totalQuestions": 5,
+          "accuracyPct": 100,
+          "avgResponseMs": 2350,
+          "isWinner": true,
+          "ratingDelta": 19,
+          "xpEarned": 120
+        },
+        {
+          "userId": "student-raka",
+          "name": "Raka Wijaya",
+          "avatarConfig": {
+            "archetypeId": "anak_kalcer",
+            "characterName": "Raka",
+            "title": "Si Anak Kalcer",
+            "skinTone": "#E8B892",
+            "hairStyle": "spiky",
+            "hairColor": "#1E293B",
+            "outfitColor": "#10B981",
+            "accessory": "beret"
+          },
+          "score": 615,
+          "correctCount": 4,
+          "totalQuestions": 5,
+          "accuracyPct": 80,
+          "avgResponseMs": 2920,
+          "isWinner": false,
+          "ratingDelta": -14,
+          "xpEarned": 70
+        }
+      ],
+      "questionLogsByUser": {
+        "student-nadia": [
+          {
+            "kanjiId": "n4-1",
+            "kanji": "約束",
+            "reading": "やくそく",
+            "meaning": "Janji",
+            "level": "N4",
+            "isCorrect": true,
+            "responseTimeMs": 2150,
+            "pointsEarned": 178
+          }
+        ],
+        "student-raka": [
+          {
+            "kanjiId": "n4-1",
+            "kanji": "約束",
+            "reading": "やくそく",
+            "meaning": "Janji",
+            "level": "N4",
+            "isCorrect": true,
+            "responseTimeMs": 2800,
+            "pointsEarned": 172
+          }
+        ]
+      }
+    }
+  ],
+  "kotobaHistory": {
+    "teacher-angel": {
+      "n5-10": {
+        "kanjiId": "n5-10",
+        "kanji": "友達",
+        "reading": "ともだち",
+        "romaji": "tomodachi",
+        "meaning": "Teman",
+        "level": "N5",
+        "exampleWord": "親友と友達",
+        "exampleReading": "しんゆうとともだち",
+        "exampleMeaning": "Sahabat dan teman",
+        "seenCount": 2,
+        "correctCount": 1,
+        "wrongCount": 1,
+        "lastResponseMs": 1900,
+        "lastSeenAt": "2026-11-19T07:29:40.893Z",
+        "mastered": false
+      },
+      "n5-11": {
+        "kanjiId": "n5-11",
+        "kanji": "食べる",
+        "reading": "たべる",
+        "romaji": "taberu",
+        "meaning": "Makan",
+        "level": "N5",
+        "exampleWord": "朝ご飯を食べる",
+        "exampleReading": "あさごはんをたべる",
+        "exampleMeaning": "Makan sarapan",
+        "seenCount": 3,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2110,
+        "lastSeenAt": "2026-11-19T06:29:40.893Z",
+        "mastered": false
+      },
+      "n5-12": {
+        "kanjiId": "n5-12",
+        "kanji": "飲む",
+        "reading": "のむ",
+        "romaji": "nomu",
+        "meaning": "Minum",
+        "level": "N5",
+        "exampleWord": "お茶を飲む",
+        "exampleReading": "おちゃをのむ",
+        "exampleMeaning": "Minum teh",
+        "seenCount": 4,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2320,
+        "lastSeenAt": "2026-11-19T05:29:40.893Z",
+        "mastered": false
+      },
+      "n5-13": {
+        "kanjiId": "n5-13",
+        "kanji": "読む",
+        "reading": "よむ",
+        "romaji": "yomu",
+        "meaning": "Membaca",
+        "level": "N5",
+        "exampleWord": "本を読む",
+        "exampleReading": "ほんをよむ",
+        "exampleMeaning": "Membaca buku",
+        "seenCount": 2,
+        "correctCount": 1,
+        "wrongCount": 1,
+        "lastResponseMs": 2530,
+        "lastSeenAt": "2026-11-19T04:29:40.893Z",
+        "mastered": false
+      },
+      "n5-14": {
+        "kanjiId": "n5-14",
+        "kanji": "書く",
+        "reading": "かく",
+        "romaji": "kaku",
+        "meaning": "Menulis",
+        "level": "N5",
+        "exampleWord": "漢字を書く",
+        "exampleReading": "かんじをかく",
+        "exampleMeaning": "Menulis kanji",
+        "seenCount": 3,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2740,
+        "lastSeenAt": "2026-11-19T03:29:40.893Z",
+        "mastered": true
+      },
+      "n5-15": {
+        "kanjiId": "n5-15",
+        "kanji": "時間",
+        "reading": "じかん",
+        "romaji": "jikan",
+        "meaning": "Waktu / Jam",
+        "level": "N5",
+        "exampleWord": "一時間",
+        "exampleReading": "いちじかん",
+        "exampleMeaning": "Satu jam",
+        "seenCount": 4,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2950,
+        "lastSeenAt": "2026-11-19T02:29:40.893Z",
+        "mastered": true
+      }
+    },
+    "student-akira": {
+      "n5-1": {
+        "kanjiId": "n5-1",
+        "kanji": "日",
+        "reading": "にち / ひ",
+        "romaji": "nichi / hi",
+        "meaning": "Hari / Matahari",
+        "level": "N5",
+        "exampleWord": "日本",
+        "exampleReading": "にほん",
+        "exampleMeaning": "Jepang",
+        "seenCount": 2,
+        "correctCount": 1,
+        "wrongCount": 1,
+        "lastResponseMs": 1900,
+        "lastSeenAt": "2026-11-19T07:29:40.893Z",
+        "mastered": false
+      },
+      "n5-2": {
+        "kanjiId": "n5-2",
+        "kanji": "水",
+        "reading": "みず",
+        "romaji": "mizu",
+        "meaning": "Air",
+        "level": "N5",
+        "exampleWord": "水曜日",
+        "exampleReading": "すいようび",
+        "exampleMeaning": "Hari Rabu",
+        "seenCount": 3,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2110,
+        "lastSeenAt": "2026-11-19T06:29:40.893Z",
+        "mastered": false
+      },
+      "n5-3": {
+        "kanjiId": "n5-3",
+        "kanji": "火",
+        "reading": "ひ",
+        "romaji": "hi",
+        "meaning": "Api",
+        "level": "N5",
+        "exampleWord": "火事",
+        "exampleReading": "かじ",
+        "exampleMeaning": "Kebakaran",
+        "seenCount": 4,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2320,
+        "lastSeenAt": "2026-11-19T05:29:40.893Z",
+        "mastered": false
+      },
+      "n5-4": {
+        "kanjiId": "n5-4",
+        "kanji": "木",
+        "reading": "き",
+        "romaji": "ki",
+        "meaning": "Pohon / Kayu",
+        "level": "N5",
+        "exampleWord": "木曜日",
+        "exampleReading": "もくようび",
+        "exampleMeaning": "Hari Kamis",
+        "seenCount": 2,
+        "correctCount": 1,
+        "wrongCount": 1,
+        "lastResponseMs": 2530,
+        "lastSeenAt": "2026-11-19T04:29:40.893Z",
+        "mastered": false
+      },
+      "n5-5": {
+        "kanjiId": "n5-5",
+        "kanji": "山",
+        "reading": "やま",
+        "romaji": "yama",
+        "meaning": "Gunung",
+        "level": "N5",
+        "exampleWord": "富士山",
+        "exampleReading": "ふじさん",
+        "exampleMeaning": "Gunung Fuji",
+        "seenCount": 4,
+        "correctCount": 2,
+        "wrongCount": 1,
+        "lastResponseMs": 490,
+        "lastSeenAt": "2026-11-19T07:30:28.244Z",
+        "mastered": true
+      },
+      "n5-6": {
+        "kanjiId": "n5-6",
+        "kanji": "川",
+        "reading": "かわ",
+        "romaji": "kawa",
+        "meaning": "Sungai",
+        "level": "N5",
+        "exampleWord": "山川",
+        "exampleReading": "やまかわ",
+        "exampleMeaning": "Gunung dan sungai",
+        "seenCount": 5,
+        "correctCount": 2,
+        "wrongCount": 1,
+        "lastResponseMs": 364,
+        "lastSeenAt": "2026-11-19T07:30:28.244Z",
+        "mastered": true
+      },
+      "n5-18": {
+        "kanjiId": "n5-18",
+        "kanji": "名前",
+        "reading": "なまえ",
+        "romaji": "namae",
+        "meaning": "Nama",
+        "level": "N5",
+        "exampleWord": "お名前",
+        "exampleReading": "おなまえ",
+        "exampleMeaning": "Nama Anda",
+        "seenCount": 1,
+        "correctCount": 0,
+        "wrongCount": 1,
+        "lastResponseMs": 799,
+        "lastSeenAt": "2026-11-19T07:30:28.244Z",
+        "mastered": false
+      },
+      "n5-16": {
+        "kanjiId": "n5-16",
+        "kanji": "電車",
+        "reading": "でんしゃ",
+        "romaji": "densha",
+        "meaning": "Kereta listrik",
+        "level": "N5",
+        "exampleWord": "電車に乗る",
+        "exampleReading": "でんしゃにのる",
+        "exampleMeaning": "Naik kereta",
+        "seenCount": 1,
+        "correctCount": 0,
+        "wrongCount": 1,
+        "lastResponseMs": 374,
+        "lastSeenAt": "2026-11-19T07:30:28.244Z",
+        "mastered": false
+      },
+      "n5-14": {
+        "kanjiId": "n5-14",
+        "kanji": "書く",
+        "reading": "かく",
+        "romaji": "kaku",
+        "meaning": "Menulis",
+        "level": "N5",
+        "exampleWord": "漢字を書く",
+        "exampleReading": "かんじをかく",
+        "exampleMeaning": "Menulis kanji",
+        "seenCount": 1,
+        "correctCount": 0,
+        "wrongCount": 1,
+        "lastResponseMs": 184,
+        "lastSeenAt": "2026-11-19T07:30:28.244Z",
+        "mastered": false
+      },
+      "hira-byu": {
+        "kanjiId": "hira-byu",
+        "kanji": "びゅ",
+        "reading": "byu",
+        "romaji": "byu",
+        "meaning": "Hiragana Yōon \"byu\"",
+        "level": "HIRAGANA",
+        "soundGroup": "youon",
+        "exampleWord": "ごびゅう",
+        "exampleReading": "byu",
+        "exampleMeaning": "Kekeliruan",
+        "seenCount": 1,
+        "correctCount": 0,
+        "wrongCount": 1,
+        "lastResponseMs": 150,
+        "lastSeenAt": "2026-12-14T06:43:25.906Z",
+        "mastered": false
+      },
+      "hira-pya": {
+        "kanjiId": "hira-pya",
+        "kanji": "ぴゃ",
+        "reading": "pya",
+        "romaji": "pya",
+        "meaning": "Hiragana Yōon \"pya\"",
+        "level": "HIRAGANA",
+        "soundGroup": "youon",
+        "exampleWord": "ろっぴゃく",
+        "exampleReading": "pya",
+        "exampleMeaning": "Enam ratus",
+        "seenCount": 1,
+        "correctCount": 1,
+        "wrongCount": 0,
+        "lastResponseMs": 150,
+        "lastSeenAt": "2026-12-14T06:43:25.906Z",
+        "mastered": false
+      },
+      "hira-gya": {
+        "kanjiId": "hira-gya",
+        "kanji": "ぎゃ",
+        "reading": "gya",
+        "romaji": "gya",
+        "meaning": "Hiragana Yōon \"gya\"",
+        "level": "HIRAGANA",
+        "soundGroup": "youon",
+        "exampleWord": "ぎゃく",
+        "exampleReading": "gya",
+        "exampleMeaning": "Kebalikan",
+        "seenCount": 1,
+        "correctCount": 0,
+        "wrongCount": 1,
+        "lastResponseMs": 150,
+        "lastSeenAt": "2026-12-14T06:43:25.906Z",
+        "mastered": false
+      },
+      "hira-myu": {
+        "kanjiId": "hira-myu",
+        "kanji": "みゅ",
+        "reading": "myu",
+        "romaji": "myu",
+        "meaning": "Hiragana Yōon \"myu\"",
+        "level": "HIRAGANA",
+        "soundGroup": "youon",
+        "exampleWord": "みゅう",
+        "exampleReading": "myu",
+        "exampleMeaning": "Bunyi myu",
+        "seenCount": 1,
+        "correctCount": 1,
+        "wrongCount": 0,
+        "lastResponseMs": 150,
+        "lastSeenAt": "2026-12-14T06:43:25.906Z",
+        "mastered": false
+      },
+      "hira-pyo": {
+        "kanjiId": "hira-pyo",
+        "kanji": "ぴょ",
+        "reading": "pyo",
+        "romaji": "pyo",
+        "meaning": "Hiragana Yōon \"pyo\"",
+        "level": "HIRAGANA",
+        "soundGroup": "youon",
+        "exampleWord": "はっぴょう",
+        "exampleReading": "pyo",
+        "exampleMeaning": "Presentasi",
+        "seenCount": 1,
+        "correctCount": 1,
+        "wrongCount": 0,
+        "lastResponseMs": 150,
+        "lastSeenAt": "2026-12-14T06:43:25.906Z",
+        "mastered": false
+      }
+    },
+    "student-nadia": {
+      "n5-7": {
+        "kanjiId": "n5-7",
+        "kanji": "学校",
+        "reading": "がっこう",
+        "romaji": "gakkou",
+        "meaning": "Sekolah",
+        "level": "N5",
+        "exampleWord": "小学校",
+        "exampleReading": "しょうがっこう",
+        "exampleMeaning": "Sekolah dasar",
+        "seenCount": 2,
+        "correctCount": 1,
+        "wrongCount": 1,
+        "lastResponseMs": 1900,
+        "lastSeenAt": "2026-11-19T07:29:40.893Z",
+        "mastered": false
+      },
+      "n5-8": {
+        "kanjiId": "n5-8",
+        "kanji": "先生",
+        "reading": "せんせい",
+        "romaji": "sensei",
+        "meaning": "Guru / Pengajar",
+        "level": "N5",
+        "exampleWord": "日本語の先生",
+        "exampleReading": "にほんごのせんせい",
+        "exampleMeaning": "Guru bahasa Jepang",
+        "seenCount": 3,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2110,
+        "lastSeenAt": "2026-11-19T06:29:40.893Z",
+        "mastered": false
+      },
+      "n5-9": {
+        "kanjiId": "n5-9",
+        "kanji": "学生",
+        "reading": "がくせい",
+        "romaji": "gakusei",
+        "meaning": "Siswa / Mahasiswa",
+        "level": "N5",
+        "exampleWord": "大学生",
+        "exampleReading": "だいがくせい",
+        "exampleMeaning": "Mahasiswa",
+        "seenCount": 4,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2320,
+        "lastSeenAt": "2026-11-19T05:29:40.893Z",
+        "mastered": false
+      },
+      "n5-10": {
+        "kanjiId": "n5-10",
+        "kanji": "友達",
+        "reading": "ともだち",
+        "romaji": "tomodachi",
+        "meaning": "Teman",
+        "level": "N5",
+        "exampleWord": "親友と友達",
+        "exampleReading": "しんゆうとともだち",
+        "exampleMeaning": "Sahabat dan teman",
+        "seenCount": 2,
+        "correctCount": 1,
+        "wrongCount": 1,
+        "lastResponseMs": 2530,
+        "lastSeenAt": "2026-11-19T04:29:40.893Z",
+        "mastered": false
+      },
+      "n5-11": {
+        "kanjiId": "n5-11",
+        "kanji": "食べる",
+        "reading": "たべる",
+        "romaji": "taberu",
+        "meaning": "Makan",
+        "level": "N5",
+        "exampleWord": "朝ご飯を食べる",
+        "exampleReading": "あさごはんをたべる",
+        "exampleMeaning": "Makan sarapan",
+        "seenCount": 3,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2740,
+        "lastSeenAt": "2026-11-19T03:29:40.893Z",
+        "mastered": true
+      },
+      "n5-12": {
+        "kanjiId": "n5-12",
+        "kanji": "飲む",
+        "reading": "のむ",
+        "romaji": "nomu",
+        "meaning": "Minum",
+        "level": "N5",
+        "exampleWord": "お茶を飲む",
+        "exampleReading": "おちゃをのむ",
+        "exampleMeaning": "Minum teh",
+        "seenCount": 4,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2950,
+        "lastSeenAt": "2026-11-19T02:29:40.893Z",
+        "mastered": true
+      }
+    },
+    "student-raka": {
+      "n5-4": {
+        "kanjiId": "n5-4",
+        "kanji": "木",
+        "reading": "き",
+        "romaji": "ki",
+        "meaning": "Pohon / Kayu",
+        "level": "N5",
+        "exampleWord": "木曜日",
+        "exampleReading": "もくようび",
+        "exampleMeaning": "Hari Kamis",
+        "seenCount": 2,
+        "correctCount": 1,
+        "wrongCount": 1,
+        "lastResponseMs": 1900,
+        "lastSeenAt": "2026-11-19T07:29:40.893Z",
+        "mastered": false
+      },
+      "n5-5": {
+        "kanjiId": "n5-5",
+        "kanji": "山",
+        "reading": "やま",
+        "romaji": "yama",
+        "meaning": "Gunung",
+        "level": "N5",
+        "exampleWord": "富士山",
+        "exampleReading": "ふじさん",
+        "exampleMeaning": "Gunung Fuji",
+        "seenCount": 3,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2110,
+        "lastSeenAt": "2026-11-19T06:29:40.893Z",
+        "mastered": false
+      },
+      "n5-6": {
+        "kanjiId": "n5-6",
+        "kanji": "川",
+        "reading": "かわ",
+        "romaji": "kawa",
+        "meaning": "Sungai",
+        "level": "N5",
+        "exampleWord": "山川",
+        "exampleReading": "やまかわ",
+        "exampleMeaning": "Gunung dan sungai",
+        "seenCount": 4,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2320,
+        "lastSeenAt": "2026-11-19T05:29:40.893Z",
+        "mastered": false
+      },
+      "n5-7": {
+        "kanjiId": "n5-7",
+        "kanji": "学校",
+        "reading": "がっこう",
+        "romaji": "gakkou",
+        "meaning": "Sekolah",
+        "level": "N5",
+        "exampleWord": "小学校",
+        "exampleReading": "しょうがっこう",
+        "exampleMeaning": "Sekolah dasar",
+        "seenCount": 2,
+        "correctCount": 1,
+        "wrongCount": 1,
+        "lastResponseMs": 2530,
+        "lastSeenAt": "2026-11-19T04:29:40.893Z",
+        "mastered": false
+      },
+      "n5-8": {
+        "kanjiId": "n5-8",
+        "kanji": "先生",
+        "reading": "せんせい",
+        "romaji": "sensei",
+        "meaning": "Guru / Pengajar",
+        "level": "N5",
+        "exampleWord": "日本語の先生",
+        "exampleReading": "にほんごのせんせい",
+        "exampleMeaning": "Guru bahasa Jepang",
+        "seenCount": 3,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2740,
+        "lastSeenAt": "2026-11-19T03:29:40.893Z",
+        "mastered": true
+      },
+      "n5-9": {
+        "kanjiId": "n5-9",
+        "kanji": "学生",
+        "reading": "がくせい",
+        "romaji": "gakusei",
+        "meaning": "Siswa / Mahasiswa",
+        "level": "N5",
+        "exampleWord": "大学生",
+        "exampleReading": "だいがくせい",
+        "exampleMeaning": "Mahasiswa",
+        "seenCount": 4,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2950,
+        "lastSeenAt": "2026-11-19T02:29:40.893Z",
+        "mastered": true
+      }
+    },
+    "student-kenji": {
+      "n5-13": {
+        "kanjiId": "n5-13",
+        "kanji": "読む",
+        "reading": "よむ",
+        "romaji": "yomu",
+        "meaning": "Membaca",
+        "level": "N5",
+        "exampleWord": "本を読む",
+        "exampleReading": "ほんをよむ",
+        "exampleMeaning": "Membaca buku",
+        "seenCount": 2,
+        "correctCount": 1,
+        "wrongCount": 1,
+        "lastResponseMs": 1900,
+        "lastSeenAt": "2026-11-19T07:29:40.893Z",
+        "mastered": false
+      },
+      "n5-14": {
+        "kanjiId": "n5-14",
+        "kanji": "書く",
+        "reading": "かく",
+        "romaji": "kaku",
+        "meaning": "Menulis",
+        "level": "N5",
+        "exampleWord": "漢字を書く",
+        "exampleReading": "かんじをかく",
+        "exampleMeaning": "Menulis kanji",
+        "seenCount": 3,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2110,
+        "lastSeenAt": "2026-11-19T06:29:40.894Z",
+        "mastered": false
+      },
+      "n5-15": {
+        "kanjiId": "n5-15",
+        "kanji": "時間",
+        "reading": "じかん",
+        "romaji": "jikan",
+        "meaning": "Waktu / Jam",
+        "level": "N5",
+        "exampleWord": "一時間",
+        "exampleReading": "いちじかん",
+        "exampleMeaning": "Satu jam",
+        "seenCount": 4,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2320,
+        "lastSeenAt": "2026-11-19T05:29:40.894Z",
+        "mastered": false
+      },
+      "n5-16": {
+        "kanjiId": "n5-16",
+        "kanji": "電車",
+        "reading": "でんしゃ",
+        "romaji": "densha",
+        "meaning": "Kereta listrik",
+        "level": "N5",
+        "exampleWord": "電車に乗る",
+        "exampleReading": "でんしゃにのる",
+        "exampleMeaning": "Naik kereta",
+        "seenCount": 2,
+        "correctCount": 1,
+        "wrongCount": 1,
+        "lastResponseMs": 2530,
+        "lastSeenAt": "2026-11-19T04:29:40.894Z",
+        "mastered": false
+      },
+      "n5-17": {
+        "kanjiId": "n5-17",
+        "kanji": "天気",
+        "reading": "てんき",
+        "romaji": "tenki",
+        "meaning": "Cuaca",
+        "level": "N5",
+        "exampleWord": "いい天気",
+        "exampleReading": "いいてんき",
+        "exampleMeaning": "Cuaca cerah",
+        "seenCount": 3,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2740,
+        "lastSeenAt": "2026-11-19T03:29:40.894Z",
+        "mastered": true
+      },
+      "n5-18": {
+        "kanjiId": "n5-18",
+        "kanji": "名前",
+        "reading": "なまえ",
+        "romaji": "namae",
+        "meaning": "Nama",
+        "level": "N5",
+        "exampleWord": "お名前",
+        "exampleReading": "おなまえ",
+        "exampleMeaning": "Nama Anda",
+        "seenCount": 4,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "lastResponseMs": 2950,
+        "lastSeenAt": "2026-11-19T02:29:40.894Z",
+        "mastered": true
+      }
+    },
+    "usr-f1de6bd7": {
+      "hira-ke": {
+        "kanjiId": "hira-ke",
+        "kanji": "け",
+        "reading": "ke",
+        "romaji": "ke",
+        "meaning": "Hiragana \"ke\"",
+        "level": "HIRAGANA",
+        "exampleWord": "けしごむ",
+        "exampleReading": "ke",
+        "exampleMeaning": "Penghapus",
+        "seenCount": 1,
+        "correctCount": 0,
+        "wrongCount": 1,
+        "lastResponseMs": 150,
+        "lastSeenAt": "2026-12-11T07:40:04.722Z",
+        "mastered": false
+      },
+      "hira-se": {
+        "kanjiId": "hira-se",
+        "kanji": "せ",
+        "reading": "se",
+        "romaji": "se",
+        "meaning": "Hiragana \"se\"",
+        "level": "HIRAGANA",
+        "exampleWord": "せかい",
+        "exampleReading": "se",
+        "exampleMeaning": "Dunia",
+        "seenCount": 1,
+        "correctCount": 1,
+        "wrongCount": 0,
+        "lastResponseMs": 150,
+        "lastSeenAt": "2026-12-11T07:40:04.722Z",
+        "mastered": false
+      },
+      "kata-i": {
+        "kanjiId": "kata-i",
+        "kanji": "イ",
+        "reading": "i",
+        "romaji": "i",
+        "meaning": "Katakana \"i\"",
+        "level": "KATAKANA",
+        "exampleWord": "イヌ",
+        "exampleReading": "i",
+        "exampleMeaning": "Anjing",
+        "seenCount": 1,
+        "correctCount": 1,
+        "wrongCount": 0,
+        "lastResponseMs": 120,
+        "lastSeenAt": "2026-12-11T07:40:17.237Z",
+        "mastered": false
+      },
+      "kata-ko": {
+        "kanjiId": "kata-ko",
+        "kanji": "コ",
+        "reading": "ko",
+        "romaji": "ko",
+        "meaning": "Katakana \"ko\"",
+        "level": "KATAKANA",
+        "exampleWord": "コーヒー",
+        "exampleReading": "ko",
+        "exampleMeaning": "Kopi",
+        "seenCount": 1,
+        "correctCount": 0,
+        "wrongCount": 1,
+        "lastResponseMs": 120,
+        "lastSeenAt": "2026-12-11T07:40:17.237Z",
+        "mastered": false
+      }
+    }
+  },
+  "gameMasterRequests": [],
+  "guilds": {
+    "guild-seed-sakura": {
+      "id": "guild-seed-sakura",
+      "name": "Guild Sakura N5",
+      "description": "Kelas pemula N5 bersama Matsui untuk latihan battle & kotoba harian.",
+      "code": "GLSAKU",
+      "ownerUserId": "teacher-angel",
+      "ownerName": "Matsui",
+      "memberIds": [
+        "student-akira",
+        "student-kenji"
+      ],
+      "invitedEmails": [],
+      "createdAt": "2026-11-23T09:09:00.999Z"
+    }
+  },
+  "processedOfflineSyncIds": {}
+}
